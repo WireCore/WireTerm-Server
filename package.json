@@ -71,6 +71,7 @@
 		"prisma-erd-generator": {
 			"@mermaid-js/mermaid-cli": "$@mermaid-js/mermaid-cli"
 		},
-		"minimatch": "^11.0.4"
+		"minimatch": "^11.0.4",
+		"effect": "^3.22.6"
 	}
 }
