@@ -24,9 +24,11 @@ if (OTEL_EXPORTER_OTLP_ENDPOINT) {
 			'service.name': OTEL_SERVICE_NAME || 'wireterm-backend',
 		}),
 		traceExporter: new OTLPTraceExporter({ url }),
-		logRecordProcessor: new BatchLogRecordProcessor({
-			exporter: new OTLPLogExporter({ url }),
-		}),
+		logRecordProcessors: [
+			new BatchLogRecordProcessor({
+				exporter: new OTLPLogExporter({ url }),
+			}),
+		],
 		instrumentations: [
 			otelInstrumentation,
 			new PinoInstrumentation(),
