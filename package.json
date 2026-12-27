@@ -44,7 +44,7 @@
 		"jose": "^6.2.3",
 		"nodemailer": "^10.2.1",
 		"nunjucks": "^3.2.4",
-		"prisma": "^7.10.1"
+		"prisma": "^8.0.1"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
